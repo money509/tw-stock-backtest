@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "ok": false,
   "error": "stockLists頁面找不到「證券代號＋股票期貨代碼」的表格(找到2個表格)",
   "stock_lists": {
@@ -7,7 +7,7 @@
     "method": "GET",
     "fetch_error": null,
     "encoding": "utf-8",
-    "bytes": 314643
+    "bytes": 313733
   },
   "fut_data_down": {
     "url": "https://www.taifex.com.tw/cht/3/futDataDown",
@@ -16,8 +16,8 @@
       "down_type": "1",
       "commodity_id": "all",
       "commodity_id2": "",
-      "queryStartDate": "2026/12/03",
-      "queryEndDate": "2026/12/17"
+      "queryStartDate": "2026/12/04",
+      "queryEndDate": "2026/12/18"
     }
   },
   "coverage": {},
